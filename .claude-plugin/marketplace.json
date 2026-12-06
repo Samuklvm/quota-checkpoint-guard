@@ -4,16 +4,12 @@
     "name": "Samuel Antônio Aquino de Alencar",
     "url": "https://github.com/Samuklvm"
   },
-  "metadata": {
-    "description": "Developer productivity and deterministic session continuity plugins for Claude Code."
-  },
   "plugins": [
     {
       "name": "quota-checkpoint-guard",
-      "displayName": "Quota & Checkpoint Guard",
       "source": "./",
-      "description": "Real-time Claude Code usage quota (5h/7d) and context window monitor with deterministic code snapshots, SHA-256 integrity checks, and exact character-level resume (file, line, column, and byte offset).",
-      "version": "1.0.0",
+      "description": "Continuous usage quota and context-window guard for Claude Chat, Cowork, and Claude Code with deterministic checkpoints and exact character-level code resume.",
+      "version": "1.2.0",
       "author": {
         "name": "Samuel Antônio Aquino de Alencar",
         "url": "https://github.com/Samuklvm"
@@ -27,8 +23,8 @@
         "context-window",
         "checkpoint",
         "handoff",
-        "statusline",
-        "resume"
+        "resume",
+        "cowork"
       ]
     }
   ]

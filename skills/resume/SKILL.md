@@ -1,15 +1,14 @@
+---
 name: resume
-description: Retoma o trabalho exatamente do ponto em que parou validando SHA-256, patch git e ancora literal em .claude/quota-guard/HANDOFF.md e snapshot.json.
-Execute o protocolo deterministico de retomada antes de editar qualquer codigo:
+description: Resume work from the exact saved character position by validating .claude/quota-guard/HANDOFF.md and snapshot.json before making any edits.
+---
 
-Leia .claude/quota-guard/HANDOFF.md e .claude/quota-guard/snapshot.json.
+Execute this deterministic resume protocol before editing any code:
 
-Verifique se os arquivos listados em file_hashes continuam com os mesmos hashes SHA-256 informados no SessionStart (ou execute shasum -a 256 caso precise reconfirmar).
-
-Se algum arquivo tiver sido alterado externamente pelo usuario apos a pausa, mostre o git diff atual e pergunte ou concilie antes de sobrescrever.
-
-Se a arvore de trabalho tiver sido limpa, verifique .claude/quota-guard/working-tree.patch antes de aplicar com git apply --check.
-
-Leia as 20 linhas ao redor de last_anchor.line no arquivo ativo para carregar o contexto exato na janela atual.
-
-Apresente em no maximo 5 linhas: qual arquivo sera editado, em qual linha/coluna exata parou e qual e a proxima micro-alteracao, e execute a continuacao imediatamente a partir desse ponto exato.
+1. **If workspace files are accessible (Claude Cowork / Claude Code):**
+   - Read `.claude/quota-guard/HANDOFF.md` and `.claude/quota-guard/snapshot.json`.
+   - Read 20 lines surrounding the saved `line` number in `active_file` to verify the exact `exact_tail` characters match what is on disk.
+   - If the file was modified externally since the checkpoint, show the differences and ask the user before overwriting.
+2. **If running in Claude Chat:**
+   - Locate the `QUOTA-GUARD CHECKPOINT` block in the conversation history and verify the exact `<<STOPPED_HERE>>` anchor.
+3. State in 4 lines or fewer: the target file, the exact stopping line/column, and the immediate next edit, then continue coding directly from that exact character.
