@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "quota-checkpoint-guard": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/quota-guard-mcp.mjs"
+      ]
+    }
+  }
+}
