@@ -2,14 +2,23 @@
   "name": "quota-checkpoint-guard",
   "displayName": "Quota & Checkpoint Guard",
   "version": "1.0.0",
-  "description": "Monitoramento continuo de janela de contexto e cotas de uso (5h/7d) com snapshot deterministico em codigo e retomada exata por linha, coluna, byte offset e SHA-256.",
+  "description": "Real-time Claude Code usage quota (5h/7d) and context window monitor with deterministic code snapshots, SHA-256 integrity checks, and exact character-level resume (file, line, column, and byte offset).",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Samuel Antônio Aquino de Alencar",
+    "url": "https://github.com/Samuklvm"
+  },
+  "homepage": "https://github.com/Samuklvm/quota-checkpoint-guard",
+  "repository": "https://github.com/Samuklvm/quota-checkpoint-guard",
   "license": "MIT",
   "keywords": [
     "rate-limit",
+    "quota",
     "context-window",
     "checkpoint",
     "handoff",
     "statusline",
-    "resume"
+    "resume",
+    "developer-tools"
   ]
 }
