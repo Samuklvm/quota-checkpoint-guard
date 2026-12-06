@@ -1,0 +1,15 @@
+{
+  "name": "quota-checkpoint-guard",
+  "displayName": "Quota & Checkpoint Guard",
+  "version": "1.0.0",
+  "description": "Monitoramento continuo de janela de contexto e cotas de uso (5h/7d) com snapshot deterministico em codigo e retomada exata por linha, coluna, byte offset e SHA-256.",
+  "license": "MIT",
+  "keywords": [
+    "rate-limit",
+    "context-window",
+    "checkpoint",
+    "handoff",
+    "statusline",
+    "resume"
+  ]
+}
