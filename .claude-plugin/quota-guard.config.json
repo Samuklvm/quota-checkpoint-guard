@@ -1,9 +1,0 @@
-{
-  "warnPct": 75,
-  "checkpointPct": 90,
-  "hardBlockPct": 96,
-  "contextWarnPct": 75,
-  "contextCheckpointPct": 85,
-  "maxSessionCostUsd": null,
-  "injectEveryTurnSummary": true
-}
